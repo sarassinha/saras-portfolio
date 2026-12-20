@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Saras Sinha | Developer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: #eee;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --purple: #a855f7;
+    --muted: #888;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 8%;
+    border-bottom: 1px solid #202020;
+    background: #050505;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: var(--purple);
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: var(--purple);
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background:
+    radial-gradient(ellipse at center,
+    #251033 0%, #100817 25%, #050505 70%);
+}
+
+.badge {
+    border: 1px solid #7135a0;
+    color: #c084fc;
+    padding: 9px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(43px, 9vw, 85px);
+    margin: 25px 0;
+    letter-spacing: -3px;
+}
+
+.hero h1 span {
+    color: var(--purple);
+    text-shadow: 0 0 30px #a855f755;
+}
+
+.hero p {
+    max-width: 550px;
+    color: #aaa;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 28px;
+    background: var(--purple);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    color: black;
+    transform: translateY(-4px);
+}
+
+marquee {
+    padding: 17px 0;
+    border-top: 1px solid #28202f;
+    border-bottom: 1px solid #28202f;
+    color: #c084fc;
+    font-size: 13px;
+    letter-spacing: 4px;
+    background: #0c0710;
+}
+
+section {
+    padding: 85px 9%;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.title span {
+    color: var(--purple);
+}
+
+.about p {
+    color: #999;
+    line-height: 2;
+    max-width: 750px;
+}
+
+.quote {
+    margin-top: 35px;
+    padding: 28px;
+    border-left: 3px solid var(--purple);
+    background: #100c14;
+    color: #d8b4fe;
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #0d0d0d;
+    border: 1px solid #29202f;
+    border-radius: 10px;
+    padding: 25px;
+    transition: .3s;
+}
+
+.card:hover {
+    border-color: var(--purple);
+    transform: translateY(-6px);
+    box-shadow: 0 0 25px #a855f715;
+}
+
+.card h3 {
+    color: #c084fc;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.details p {
+    color: #aaa;
+    padding: 9px 0;
+}
+
+.details strong {
+    color: #c084fc;
+}
+
+.contact {
+    text-align: center;
+    background: #0b0710;
+}
+
+.contact p {
+    color: #999;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #222;
+    color: #666;
+    font-size: 12px;
+}
+
+@media(max-width: 600px) {
+    nav {
+        padding: 20px 5%;
+    }
+
+    nav a {
+        margin-left: 9px;
+        font-size: 11px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">SARAS.</div>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+    </div>
+</nav>
+
+<header class="hero">
+
+    <div class="badge">
+        ✦ NEW DEVELOPER • ON A JOURNEY
+    </div>
+
+    <h1>I'm <span>Saras Sinha.</span></h1>
+
+    <p>
+        A beginner developer with a curious mind,
+        a creative vision and a passion for technology.
+        I'm here to learn, experiment and build.
+    </p>
+
+    <a href="#about" class="btn">
+        Discover My Journey →
+    </a>
+
+</header>
+
+<marquee scrollamount="4">
+    LEARN • BUILD • EXPLORE • CREATE •
+    MAKE MISTAKES • IMPROVE • REPEAT •
+    LEARN • BUILD • EXPLORE • CREATE •
+</marquee>
+
+<section id="about">
+
+    <h2 class="title">About <span>Me.</span></h2>
+
+    <p>
+        Hello! I'm Saras Sinha, a student and an
+        aspiring web developer.
+
+        I'm currently exploring the world of web
+        development and learning how to turn ideas
+        into real digital experiences.
+
+        I'm new to development, but I'm serious
+        about learning and improving my skills.
+        This website represents the beginning
+        of my journey.
+    </p>
+
+    <div class="quote">
+        "Great things don't happen overnight.
+        Every expert was once a beginner.
+        The difference is the courage to start
+        and the patience to continue."
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2 class="title">My <span>Skills.</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>
+                Learning to create structured
+                and meaningful web pages.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>
+                Exploring layouts, designs,
+                animations and styling.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>
+                A technology I'm looking forward
+                to learning.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>GitHub</h3>
+            <p>
+                Exploring repositories,
+                version control and open source.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2 class="title">My <span>Projects.</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>
+                My first personal website,
+                built to document my journey.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Future Projects</h3>
+            <p>
+                New ideas, experiments and
+                digital creations are coming.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="title">Personal <span>Details.</span></h2>
+
+    <div class="card details">
+        <p><strong>Name:</strong> Saras Sinha</p>
+        <p><strong>Class:</strong> 9th Standard</p>
+        <p><strong>Developer Level:</strong> Beginner</p>
+        <p><strong>Interests:</strong> Technology & Creativity</p>
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="title">Let's <span>Connect.</span></h2>
+
+    <p>
+        Every journey starts somewhere.
+        This is where mine begins.
+    </p>
+
+    <a href="https://github.com/sarassinha"
+       class="btn">
+       Explore My GitHub →
+    </a>
+
+</section>
+
+<footer>
+    © 2026 Saras Sinha • Designed with curiosity.
+</footer>
+
+</body>
+</html>
